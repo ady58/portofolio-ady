@@ -90,19 +90,25 @@
       </div>
 
       <p class="mx-auto mt-14 max-w-3xl text-center text-2xl font-medium leading-snug tracking-tight sm:text-3xl md:text-4xl">
-        <span data-i18n="hero.lead1">Saya membantu bisnis Anda tumbuh lewat</span>
-        <span class="text-accent" data-i18n="hero.leadHl1">website</span>,
-        <span class="text-accent" data-i18n="hero.leadHl2">desain</span>,
-        <span data-i18n="hero.lead2">iklan, otomasi AI, dan riset</span>
-        <span class="text-accent" data-i18n="hero.leadHl3">yang terukur.</span>
+        <!-- TEBAKAN: tagline hero (fokus website & desain) -->
+        <span data-i18n="hero.lead1">Saya membuat</span>
+        <span class="text-accent" data-i18n="hero.leadHl1">website</span>
+        <span data-i18n="hero.lead2">dan</span>
+        <span class="text-accent" data-i18n="hero.leadHl2">desain</span>
+        <span data-i18n="hero.lead3">yang membuat bisnis Anda tampil profesional dan dipercaya.</span>
       </p>
-    </section>
 
-    <div class="mt-14 bg-neutral-100">
-      <div class="ph mx-auto aspect-[4/3] max-w-3xl sm:aspect-[16/9]" data-label="assets/foto.jpg — foto profil">
-        <img src="assets/foto.jpg" alt="Foto Ady" onerror="this.remove()" class="object-top" />
+      <!-- TEBAKAN: teks dua tombol hero -->
+      <div class="mt-10 flex flex-wrap justify-center gap-3 pb-24">
+        <a href="#proyek" class="inline-flex items-center gap-2 rounded-full bg-neutral-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-neutral-700">
+          <span data-i18n="hero.ctaProjects">Lihat Proyek</span>
+          <span class="text-accent">↗</span>
+        </a>
+        <a href="#kontak" class="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white transition hover:bg-accent-dark">
+          <span data-i18n="hero.ctaContact">Hubungi Saya</span>
+        </a>
       </div>
-    </div>
+    </section>
 
     <!-- ============ TENTANG + KEAHLIAN ============ -->
     <section id="tentang" class="mx-auto max-w-6xl scroll-mt-20 px-5 py-24">
@@ -110,20 +116,31 @@
         <div>
           <p class="text-sm font-medium text-accent" data-i18n="about.kicker">[ Tentang Saya ]</p>
           <h2 class="mt-3 text-4xl font-semibold tracking-tight md:text-5xl" data-i18n="about.title">Halo, saya Ady.</h2>
+          <div class="ph mt-8 aspect-[4/5] max-w-xs rounded-sm md:max-w-none" data-label="assets/foto.jpg — foto profil">
+            <img src="assets/foto.jpg" alt="Foto Ady" onerror="this.remove()" class="object-top" />
+          </div>
         </div>
         <div>
+          <!-- TEBAKAN: paragraf latar belakang (fakta: staf Humas & Protokoler UNIMMA, lulusan S2 Informatika UAD) -->
           <p class="text-lg leading-relaxed text-neutral-600" data-i18n="about.body">
-            Saya membantu pemilik usaha membangun kehadiran digital: dari website dan desain, iklan, hingga otomasi AI dan riset. Saya senang bekerja langsung dengan klien, dari ide awal sampai hasil yang bisa diukur.
+            Saya staf Humas &amp; Protokoler di UNIMMA dan lulusan S2 Informatika UAD. Sehari-hari saya terbiasa menyampaikan pesan dengan jelas kepada banyak orang, dan latar belakang informatika membuat saya bisa mewujudkannya sebagai produk digital. Perpaduan itu yang saya bawa ke setiap proyek klien.
           </p>
 
-          <h3 class="mt-10 text-sm font-semibold uppercase tracking-wider text-neutral-400" data-i18n="about.skills">Keahlian saya</h3>
-          <ul class="mt-4 flex flex-wrap gap-2 text-sm">
-            <li class="rounded-full border border-neutral-200 px-4 py-1.5">Web Dev</li>
-            <li class="rounded-full border border-neutral-200 px-4 py-1.5">Design</li>
-            <li class="rounded-full border border-neutral-200 px-4 py-1.5">Ads</li>
-            <li class="rounded-full border border-neutral-200 px-4 py-1.5">AI Automation</li>
-            <li class="rounded-full border border-neutral-200 px-4 py-1.5">Researcher</li>
-          </ul>
+          <!-- TEBAKAN: tiga angka (3+ tahun, 10+ proyek, 8+ klien) belum dikonfirmasi; ganti dengan angka sebenarnya -->
+          <dl class="mt-10 grid grid-cols-3 gap-4 border-t border-neutral-200 pt-8">
+            <div>
+              <dt class="text-4xl font-semibold tracking-tight md:text-5xl">3<span class="text-accent">+</span></dt>
+              <dd class="mt-1 text-sm text-neutral-500" data-i18n="about.stat1">Tahun pengalaman</dd>
+            </div>
+            <div>
+              <dt class="text-4xl font-semibold tracking-tight md:text-5xl">10<span class="text-accent">+</span></dt>
+              <dd class="mt-1 text-sm text-neutral-500" data-i18n="about.stat2">Proyek selesai</dd>
+            </div>
+            <div>
+              <dt class="text-4xl font-semibold tracking-tight md:text-5xl">8<span class="text-accent">+</span></dt>
+              <dd class="mt-1 text-sm text-neutral-500" data-i18n="about.stat3">Klien terbantu</dd>
+            </div>
+          </dl>
 
           <a href="assets/cv.pdf" download class="mt-10 inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white transition hover:bg-accent-dark">
             <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
@@ -141,63 +158,90 @@
           <p class="mx-auto mt-4 max-w-xl text-neutral-500" data-i18n="projects.subtitle">Beberapa pekerjaan yang pernah saya tangani, masing-masing dengan tantangan dan solusinya sendiri.</p>
         </div>
 
-        <!-- PLACEHOLDER: ganti isi kartu dengan proyek Anda. Gambar: assets/proyek/proyek-1.jpg, dst.
-             Tag = nama keahlian (Web Dev / Design / Ads / AI Automation / Researcher).
-             Link GitHub bersifat opsional: hapus bila proyek tidak punya repositori (mis. Ads, Research). -->
+        <!-- Gambar proyek ada di assets/proyek/. Nama kartu 1, 5, 6 dan semua deskripsi = TEBAKAN (js/main.js, projects.p1-p6).
+             Link "Lihat Hasil" masih "#" (belum ada URL). Kartu "Iklan Meta Fanpage UNIMMA" ditunda sampai gambarnya ada.
+             Tag = nama keahlian (Web Dev / Design / Ads / AI Automation / Researcher). -->
         <div class="mt-16 grid gap-x-8 gap-y-14 md:grid-cols-2">
 
           <article class="group">
-            <a href="#" target="_blank" rel="noopener" class="ph block aspect-[4/3] rounded-sm" data-label="assets/proyek/proyek-1.jpg">
-              <img src="assets/proyek/proyek-1.jpg" alt="Proyek 1" onerror="this.remove()" class="transition duration-500 group-hover:scale-105" />
+            <a href="#" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
+              <img src="assets/proyek/web-fai-unimma.webp" alt="Tampilan beranda Website FAI UNIMMA dengan banner hero hijau, statistik lulusan, dan bagian berita terbaru" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
             </a>
             <div class="mt-4 flex items-start justify-between gap-4">
-              <h3 class="text-lg font-semibold transition group-hover:text-accent">Nama Proyek 1</h3>
+              <h3 class="text-lg font-semibold transition group-hover:text-accent">Website FAI UNIMMA</h3>
               <p class="shrink-0 text-xs text-neutral-400">Web Dev</p>
             </div>
-            <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p1">Deskripsi singkat proyek: masalah klien dan hasil yang dicapai.</p>
+            <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p1">Situs resmi Fakultas Agama Islam UNIMMA untuk menyampaikan informasi program studi, berita, dan pendaftaran mahasiswa baru.</p>
             <div class="mt-3 flex gap-4 text-sm font-medium">
               <a href="#" target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> ↗</a>
-              <a href="#" target="_blank" rel="noopener" class="text-neutral-500 hover:text-neutral-900">GitHub ↗</a>
             </div>
           </article>
 
           <article class="group md:mt-24">
-            <a href="#" target="_blank" rel="noopener" class="ph block aspect-[4/3] rounded-sm" data-label="assets/proyek/proyek-2.jpg">
-              <img src="assets/proyek/proyek-2.jpg" alt="Proyek 2" onerror="this.remove()" class="transition duration-500 group-hover:scale-105" />
+            <a href="#" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
+              <img src="assets/proyek/tiket-jalan-sehat.png" alt="E-tiket Jalan Sehat Milad 62 UNIMMA berwarna oranye dengan jadwal dan lokasi penukaran kaos; data peserta dan kode QR diburamkan" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
             </a>
             <div class="mt-4 flex items-start justify-between gap-4">
-              <h3 class="text-lg font-semibold transition group-hover:text-accent">Nama Proyek 2</h3>
-              <p class="shrink-0 text-xs text-neutral-400">Design</p>
+              <h3 class="text-lg font-semibold transition group-hover:text-accent">Sistem Tiket Jalan Sehat UNIMMA</h3>
+              <p class="shrink-0 text-xs text-neutral-400">Web Dev</p>
             </div>
-            <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p2">Deskripsi singkat proyek: masalah klien dan hasil yang dicapai.</p>
+            <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p2">Sistem e-tiket untuk Jalan Sehat Milad 62 UNIMMA, lengkap dengan kode QR untuk penukaran kaos dan kupon.</p>
             <div class="mt-3 flex gap-4 text-sm font-medium">
               <a href="#" target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> ↗</a>
             </div>
           </article>
 
           <article class="group">
-            <a href="#" target="_blank" rel="noopener" class="ph block aspect-[4/3] rounded-sm" data-label="assets/proyek/proyek-3.jpg">
-              <img src="assets/proyek/proyek-3.jpg" alt="Proyek 3" onerror="this.remove()" class="transition duration-500 group-hover:scale-105" />
+            <a href="#" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
+              <img src="assets/proyek/website-digitaka.png" alt="Halaman beranda Website Digitaka bertema gelap dengan judul &quot;Tingkatkan level bisnismu dengan website profesional&quot;" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
             </a>
             <div class="mt-4 flex items-start justify-between gap-4">
-              <h3 class="text-lg font-semibold transition group-hover:text-accent">Nama Proyek 3</h3>
-              <p class="shrink-0 text-xs text-neutral-400">Ads</p>
+              <h3 class="text-lg font-semibold transition group-hover:text-accent">Website Digitaka</h3>
+              <p class="shrink-0 text-xs text-neutral-400">Web Dev</p>
             </div>
-            <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p3">Deskripsi singkat proyek: masalah klien dan hasil yang dicapai.</p>
+            <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p3">Website untuk Digitaka yang menampilkan profil dan layanannya dengan tampilan rapi dan responsif.</p>
             <div class="mt-3 flex gap-4 text-sm font-medium">
               <a href="#" target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> ↗</a>
             </div>
           </article>
 
           <article class="group md:mt-24">
-            <a href="#" target="_blank" rel="noopener" class="ph block aspect-[4/3] rounded-sm" data-label="assets/proyek/proyek-4.jpg">
-              <img src="assets/proyek/proyek-4.jpg" alt="Proyek 4" onerror="this.remove()" class="transition duration-500 group-hover:scale-105" />
+            <a href="#" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
+              <img src="assets/proyek/riset-hilal.jpg" alt="Poster riset Magister Informatika UAD tentang optimasi Phase Stretch Transform dan Morphological Arc Filtering untuk deteksi hilal otomatis" loading="lazy" class="h-full w-full object-cover object-top transition duration-500 group-hover:scale-105" />
             </a>
             <div class="mt-4 flex items-start justify-between gap-4">
-              <h3 class="text-lg font-semibold transition group-hover:text-accent">Nama Proyek 4</h3>
-              <p class="shrink-0 text-xs text-neutral-400">AI Automation</p>
+              <h3 class="text-lg font-semibold transition group-hover:text-accent">Riset Deteksi Hilal</h3>
+              <p class="shrink-0 text-xs text-neutral-400">Researcher</p>
             </div>
-            <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p4">Deskripsi singkat proyek: masalah klien dan hasil yang dicapai.</p>
+            <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p4">Riset deteksi hilal otomatis dengan Phase Stretch Transform dan Morphological Arc Filtering, dirangkum dalam poster ilmiah.</p>
+            <div class="mt-3 flex gap-4 text-sm font-medium">
+              <a href="#" target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> ↗</a>
+            </div>
+          </article>
+
+          <article class="group">
+            <a href="#" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
+              <img src="assets/proyek/desain-ui-ux.webp" alt="Rancangan antarmuka UI/UX situs properti Raku.com dengan pencarian rumah dan daftar listing" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+            </a>
+            <div class="mt-4 flex items-start justify-between gap-4">
+              <h3 class="text-lg font-semibold transition group-hover:text-accent">Desain UI/UX</h3>
+              <p class="shrink-0 text-xs text-neutral-400">Design</p>
+            </div>
+            <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p5">Rancangan antarmuka (UI/UX) situs properti, dari beranda dan pencarian sampai daftar listing.</p>
+            <div class="mt-3 flex gap-4 text-sm font-medium">
+              <a href="#" target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> ↗</a>
+            </div>
+          </article>
+
+          <article class="group md:mt-24">
+            <a href="#" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
+              <img src="assets/proyek/desain-book-abstract.jpg" alt="Desain sampul Book of Abstract Borobudur International Symposium ke-7 tahun 2025 berwarna hijau tosca" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+            </a>
+            <div class="mt-4 flex items-start justify-between gap-4">
+              <h3 class="text-lg font-semibold transition group-hover:text-accent">Desain Book of Abstract</h3>
+              <p class="shrink-0 text-xs text-neutral-400">Design</p>
+            </div>
+            <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p6">Desain sampul Book of Abstract untuk Borobudur International Symposium ke-7 (2025).</p>
             <div class="mt-3 flex gap-4 text-sm font-medium">
               <a href="#" target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> ↗</a>
             </div>
@@ -247,7 +291,7 @@
 
     <!-- ============ KONTAK ============ -->
     <section id="kontak" class="scroll-mt-20 border-t border-neutral-100 py-24">
-      <div class="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-2 md:items-end">
+      <div class="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-2 md:items-center md:gap-16">
         <div>
           <h2 class="text-3xl font-semibold leading-tight tracking-tight md:text-4xl">
             <span data-i18n="contact.title1">Punya proyek?</span><br />
@@ -271,10 +315,10 @@
           </div>
         </div>
 
-        <ul class="flex gap-6 text-lg font-medium tracking-tight md:justify-end">
-          <li><a href="https://github.com/adymndz" target="_blank" rel="noopener" class="hover:text-accent">GitHub ↗</a></li>
-          <li><a href="https://www.linkedin.com/in/adymndz" target="_blank" rel="noopener" class="hover:text-accent">LinkedIn ↗</a></li>
-          <li><a href="https://www.instagram.com/adymndz" target="_blank" rel="noopener" class="hover:text-accent">Instagram ↗</a></li>
+        <ul class="divide-y divide-neutral-200 border-y border-neutral-200 text-xl font-medium tracking-tight">
+          <li><a href="https://github.com/adymndz" target="_blank" rel="noopener" class="flex items-center justify-between py-5 hover:text-accent">GitHub <span class="text-accent">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/in/adymndz" target="_blank" rel="noopener" class="flex items-center justify-between py-5 hover:text-accent">LinkedIn <span class="text-accent">↗</span></a></li>
+          <li><a href="https://www.instagram.com/adymndz" target="_blank" rel="noopener" class="flex items-center justify-between py-5 hover:text-accent">Instagram <span class="text-accent">↗</span></a></li>
         </ul>
       </div>
     </section>
