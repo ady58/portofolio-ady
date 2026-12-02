@@ -11,7 +11,7 @@ Website portofolio satu halaman milik **Ady** (nama tampil **adymndz**) untuk me
 
 ## Aturan kerja
 
-- **`docs/spec.md` adalah sumber kebenaran untuk konten.** Di sana setiap data ditandai ✅ FINAL / ⚠️ TEBAKAN / 🔲 PLACEHOLDER. Kalau draf berbeda dengan spec, spec yang benar. Bagian 4 spec berisi daftar perubahan yang belum diterapkan ke draf.
+- **`docs/spec.md` adalah sumber kebenaran untuk konten.** Di sana setiap data ditandai ✅ FINAL / ⚠️ TEBAKAN / 🔲 PLACEHOLDER. Kalau draf berbeda dengan spec, spec yang benar. Teks usulan yang belum dikonfirmasi diberi komentar `TEBAKAN` di `js/main.js`; hapus komentarnya setelah pengguna menyetujui teksnya.
 - Jangan mengarang data pribadi (nama, kota, kontak, proyek). Tanyakan dulu sebelum menulis kode bila ada yang belum jelas. Setiap teks baru yang merupakan tebakan dicatat di spec sebagai ⚠️.
 - Bahasa komunikasi dengan pengguna: Bahasa Indonesia.
 - `referensi/` berisi gambar desain acuan, jangan diubah. Gaya utama mengikuti `referensi/095afb6641248d7e6636964d2c326468.webp` (Miller Smith).

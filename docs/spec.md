@@ -10,7 +10,7 @@ Dokumen ini merangkum tujuan, susunan halaman, dan status setiap konten. Ini ada
 | ⚠️ TEBAKAN | Saya isi sendiri tanpa konfirmasi. **Mohon dicek atau diganti.** |
 | 🔲 PLACEHOLDER | Teks/gambar contoh. **Wajib diganti sebelum online.** |
 
-> **Catatan:** draf `index.html` dan `js/main.js` **belum** memakai keputusan terbaru (nama, kota, kontak, keahlian). Kolom "Draf sekarang" menunjukkan isi draf, dan kolom "Nilai yang benar" menunjukkan isi yang seharusnya. Daftar perubahannya ada di bagian 4.
+> **Catatan (2026-12-02):** 9 perubahan di bagian 4 **sudah diterapkan** ke `index.html` dan `js/main.js`. Kolom "Draf sekarang" di bagian 3 menunjukkan isi draf *sebelum* perubahan itu; kolom "Nilai yang benar" kini sama dengan isi file. Teks ⚠️ TEBAKAN memakai usulan di bawah dan ditandai komentar `TEBAKAN` di `js/main.js` / `index.html`.
 
 ---
 
@@ -106,7 +106,7 @@ Semua teks di atas juga punya versi Inggris di `js/main.js` yang perlu disesuaik
 | `assets/cv.pdf` | 🔲 PLACEHOLDER (belum ada) | Tombol "Unduh CV" gagal sampai file ini ada. |
 | `assets/proyek/proyek-1.jpg` … `proyek-4.jpg` | 🔲 PLACEHOLDER (folder kosong) | Rasio 4:3. |
 
-## 4. Daftar perubahan untuk draf (belum dikerjakan)
+## 4. Daftar perubahan untuk draf — ✅ SUDAH DITERAPKAN (2026-12-02)
 
 1. Ganti nama tampil `Ady` → `adymndz` di `<title>`, logo navbar, `<h1>` hero, dan footer (2×). `about.title` tetap "Ady".
 2. Kota → `Magelang, Indonesia`.
@@ -116,7 +116,13 @@ Semua teks di atas juga punya versi Inggris di `js/main.js` yang perlu disesuaik
 6. Chip teknologi → 5 keahlian; `about.skills` → "Keahlian saya" / "What I do".
 7. Layanan: 4 item → 5 item ([05] baru), kunci `services.s5.*`.
 8. Perbarui `hero.role`, kalimat hero, `about.body`, meta description untuk mencakup 5 keahlian.
-9. Kartu proyek: label link fleksibel (mis. "Lihat Hasil" bila tidak ada GitHub).
+9. Kartu proyek: link utama kini berlabel "Lihat Hasil" / "View Result" (`projects.view`); link GitHub hanya ada di kartu 1 dan bersifat opsional. Tag proyek placeholder = nama keahlian (Web Dev, Design, Ads, AI Automation).
+
+Hasil penerapan yang perlu diketahui:
+- Teks hero baru: "Saya membantu bisnis Anda tumbuh lewat **website**, **desain**, iklan, otomasi AI, dan riset **yang terukur.**" (⚠️ TEBAKAN; kata oranye mengikuti kerangka lama).
+- Pesan WA otomatis: "Halo Ady, saya tertarik bekerja sama untuk sebuah proyek. Boleh diskusi?" (⚠️ TEBAKAN).
+- Footer: "© tahun adymndz".
+- Nama keahlian (chip dan judul layanan) sama di ID dan EN, tidak diterjemahkan.
 
 ## 5. Di luar cakupan (untuk saat ini)
 
