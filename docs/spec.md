@@ -31,6 +31,14 @@ Dokumen ini merangkum tujuan, susunan halaman, dan status setiap konten. Ini ada
 > - Kontak: ditambah Dribbble dan Pinterest ✅.
 > - Footer: kalimat "Dibuat dengan HTML & Tailwind CSS" dihapus ✅.
 
+> **Audit pra-rilis (2026-12-08, berlaku):**
+> - `<title>` dan `og:title`: "adymndz — Web Developer & UI/UX Designer" ✅.
+> - Link "Lihat Hasil" hanya di kartu yang punya URL: Digitaka → `https://digitaka.id` ✅. Kartu lain tanpa link.
+> - Favicon `assets/favicon.svg` ("a" putih berlatar hitam, titik oranye) ⚠️ TEBAKAN desain.
+> - Gambar Digitaka dipotong dari sisi kanan (`object-left`) agar judulnya terbaca.
+> - 🔲 Belum: `assets/og-image.jpg`, alamat domain (untuk `og:image`, `og:url`, canonical), konversi `website-digitaka.png` (780 KB) ke WebP.
+> - Saat upload, kirim hanya `index.html`, `js/`, `assets/`. Jangan sertakan `sumber-asli/` (berisi gambar asli yang belum disensor).
+
 ## 1. Tujuan & audiens
 
 | Hal | Keputusan | Status |
@@ -82,10 +90,10 @@ Dokumen ini merangkum tujuan, susunan halaman, dan status setiap konten. Ini ada
 
 | Data | Draf sekarang | Nilai yang benar | Status |
 |---|---|---|---|
-| Chip keahlian di Tentang Saya | – | **Dihapus** (review 2026-12-02) agar tidak mengulang Layanan; diganti 3 angka (lihat 3c) | ✅ FINAL |
+| Chip keahlian di Tentang Saya | – | Tampil, mengikuti CV, bersama 3 angka (lihat revisi ketiga) | ✅ FINAL |
 | Judul Layanan [01]–[05] | 4 layanan website (Landing Page, Company Profile, Website Toko, Perbaikan & Optimasi) | **[01] Web Dev · [02] Design · [03] Ads · [04] AI Automation · [05] Researcher** | ✅ FINAL |
 | Deskripsi tiap layanan | – | Belum ada; usulan saya di bawah | ⚠️ TEBAKAN |
-| Peran di hero | "Web & Frontend Developer" | Usulan: "Web Developer & Digital Specialist" | ⚠️ TEBAKAN |
+| Peran di hero | "Web & Frontend Developer" | **"Web Developer & UI/UX Designer"** (dari CV) | ✅ FINAL |
 | Keahlian di tagline hero | – | Hanya **2 keahlian utama: website dan desain** | ✅ FINAL |
 
 Usulan deskripsi layanan (⚠️ semuanya tebakan, mohon diperbaiki):
@@ -106,7 +114,10 @@ Usulan deskripsi layanan (⚠️ semuanya tebakan, mohon diperbaiki):
 | Tombol hero | "Lihat Proyek" / "Hubungi Saya" (EN: View Projects / Contact Me) | ⚠️ TEBAKAN | `hero.ctaProjects`, `hero.ctaContact` |
 | Paragraf Tentang Saya | Fokus pada keahlian yang ditawarkan, tanpa nama instansi. Disusun dari CV. | ⚠️ TEBAKAN | `about.body` |
 | Tiga angka di Tentang | **3+** tahun pengalaman · **50+** proyek selesai · **20+** klien terbantu. Angka dari pengguna (2026-12-08). | ✅ FINAL | angka di `index.html`; label `about.stat1-3` |
-| Meta description | "Portofolio Ady, Web/Frontend Developer freelance." | ⚠️ TEBAKAN | `index.html` `<head>` |
+| Meta description (juga `og:description`) | "Portofolio adymndz (Ady): web development, desain UI/UX, ads, AI automation, dan riset untuk klien freelance. Berbasis di Magelang." | ⚠️ TEBAKAN | `index.html` `<head>` |
+| Subjudul Proyek | "Beberapa pekerjaan yang pernah saya tangani, masing-masing dengan tantangan dan solusinya sendiri." | ⚠️ TEBAKAN | `projects.subtitle` |
+| Subjudul Layanan | "Apa yang bisa saya bantu untuk bisnis Anda." | ⚠️ TEBAKAN | `services.subtitle` |
+| Judul Kontak | "Punya proyek? Mari bicara." | ⚠️ TEBAKAN | `contact.title1-2` |
 
 Semua teks di atas juga punya versi Inggris di `js/main.js` yang perlu disesuaikan.
 
@@ -126,7 +137,7 @@ Ditunda: **Iklan Meta Fanpage UNIMMA** (tag Ads), kartunya dihapus sementara kar
 | Data | Status |
 |---|---|
 | Deskripsi singkat 6 proyek (ID + EN, `projects.p1-p6`) | ⚠️ TEBAKAN: ditulis dari judul dan isi gambar, tanpa klaim hasil/angka. **Mohon dikoreksi sesuai kenyataan.** |
-| Link "Lihat Hasil" tiap proyek | 🔲 PLACEHOLDER (`#`) |
+| Link "Lihat Hasil" | ✅ Digitaka (`https://digitaka.id`). Lima kartu lain tanpa link sampai ada URL |
 | Link GitHub | Dihapus dari semua kartu (belum ada repositori yang dikonfirmasi); tambahkan lagi bila ada |
 | Gambar proyek | ✅ Sudah ada (6 file). Tampil rasio 4:3 dengan `object-cover`, `loading="lazy"`, alt text deskriptif. |
 | Alt text gambar | Bahasa Indonesia, tidak ikut toggle bahasa (belum diterjemahkan ke EN) |
@@ -151,7 +162,7 @@ Ditunda: **Iklan Meta Fanpage UNIMMA** (tag Ads), kartunya dihapus sementara kar
 8. Perbarui `hero.role`, kalimat hero, `about.body`, meta description untuk mencakup 5 keahlian.
 9. Kartu proyek: link utama kini berlabel "Lihat Hasil" / "View Result" (`projects.view`); link GitHub hanya ada di kartu 1 dan bersifat opsional. Tag proyek placeholder = nama keahlian (Web Dev, Design, Ads, AI Automation).
 
-Hasil penerapan yang perlu diketahui:
+Hasil penerapan saat itu (riwayat; bagian 4, 4b, 4c bisa sudah diganti revisi yang lebih baru):
 - Teks hero baru: "Saya membantu bisnis Anda tumbuh lewat **website**, **desain**, iklan, otomasi AI, dan riset **yang terukur.**" (⚠️ TEBAKAN; kata oranye mengikuti kerangka lama).
 - Pesan WA otomatis: "Halo Ady, saya tertarik bekerja sama untuk sebuah proyek. Boleh diskusi?" (⚠️ TEBAKAN).
 - Footer: "© tahun adymndz".

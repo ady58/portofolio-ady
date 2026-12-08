@@ -3,9 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>adymndz — Web Developer &amp; Digital Specialist</title>
+  <title>adymndz — Web Developer &amp; UI/UX Designer</title>
   <!-- TEBAKAN: meta description (lihat docs/spec.md) -->
   <meta name="description" content="Portofolio adymndz (Ady): web development, desain UI/UX, ads, AI automation, dan riset untuk klien freelance. Berbasis di Magelang." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- Preview saat link dibagikan -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:title" content="adymndz — Web Developer &amp; UI/UX Designer" />
+  <meta property="og:description" content="Portofolio adymndz (Ady): web development, desain UI/UX, ads, AI automation, dan riset untuk klien freelance. Berbasis di Magelang." />
+  <!-- BELUM AKTIF: butuh alamat domain dan assets/og-image.jpg (1200x630, belum dibuat).
+       Setelah keduanya ada, ganti DOMAIN lalu keluarkan tag ini dari komentar.
+  <link rel="canonical" href="https://DOMAIN/" />
+  <meta property="og:url" content="https://DOMAIN/" />
+  <meta property="og:image" content="https://DOMAIN/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -193,41 +209,35 @@
         </div>
 
         <!-- Gambar proyek ada di assets/proyek/. Nama kartu 2, 5, 6 dan semua deskripsi = TEBAKAN (js/main.js, projects.p1-p6).
-             Link "Lihat Hasil" masih "#" (belum ada URL). Kartu "Iklan Meta Fanpage UNIMMA" ditunda sampai gambarnya ada.
+             Hanya kartu yang punya URL yang diberi link "Lihat Hasil" (sekarang: Digitaka). Kartu "Iklan Meta Fanpage UNIMMA" ditunda sampai gambarnya ada.
              Tag = nama keahlian (Web Dev / Design / Ads / AI Automation / Researcher). -->
         <div class="mt-16 grid gap-x-8 gap-y-14 md:grid-cols-2">
 
           <article class="group">
-            <a href="#" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
+            <div class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
               <img src="assets/proyek/web-fakultas-kampus.webp" alt="Tampilan beranda website fakultas dengan banner hero hijau, statistik lulusan, dan bagian berita terbaru" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-            </a>
+            </div>
             <div class="mt-4 flex items-start justify-between gap-4">
               <h3 class="text-lg font-semibold transition group-hover:text-accent">Website Fakultas Kampus</h3>
               <p class="shrink-0 text-xs text-neutral-400">Web Dev</p>
             </div>
             <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p1">Situs resmi sebuah fakultas untuk menyampaikan informasi program studi, berita, dan pendaftaran mahasiswa baru.</p>
-            <div class="mt-3 flex gap-4 text-sm font-medium">
-              <a href="#" target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> <svg class="inline-block h-[1.25em] w-[1.25em] shrink-0 align-[-0.25em] text-accent" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-            </div>
           </article>
 
           <article class="group md:mt-24">
-            <a href="#" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
+            <div class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
               <img src="assets/proyek/desain-ui-ux-mobile.webp" alt="Tiga layar aplikasi Alif Bank: beranda dengan saldo, pindai kode QR, dan ringkasan pembayaran" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-            </a>
+            </div>
             <div class="mt-4 flex items-start justify-between gap-4">
               <h3 class="text-lg font-semibold transition group-hover:text-accent">Desain UI/UX Aplikasi Alif Bank</h3>
               <p class="shrink-0 text-xs text-neutral-400">Design</p>
             </div>
             <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p2">Rancangan antarmuka aplikasi perbankan di ponsel, dari beranda dan pindai QR sampai halaman pembayaran.</p>
-            <div class="mt-3 flex gap-4 text-sm font-medium">
-              <a href="#" target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> <svg class="inline-block h-[1.25em] w-[1.25em] shrink-0 align-[-0.25em] text-accent" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-            </div>
           </article>
 
           <article class="group">
-            <a href="#" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
-              <img src="assets/proyek/website-digitaka.png" alt="Halaman beranda Website Digitaka bertema gelap dengan judul &quot;Tingkatkan level bisnismu dengan website profesional&quot;" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+            <a href="https://digitaka.id" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
+              <img src="assets/proyek/website-digitaka.png" alt="Halaman beranda Website Digitaka bertema gelap dengan judul &quot;Tingkatkan level bisnismu dengan website profesional&quot;" loading="lazy" class="h-full w-full object-cover object-left transition duration-500 group-hover:scale-105" />
             </a>
             <div class="mt-4 flex items-start justify-between gap-4">
               <h3 class="text-lg font-semibold transition group-hover:text-accent">Website Digitaka</h3>
@@ -235,50 +245,41 @@
             </div>
             <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p3">Website untuk Digitaka yang menampilkan profil dan layanannya dengan tampilan rapi dan responsif.</p>
             <div class="mt-3 flex gap-4 text-sm font-medium">
-              <a href="#" target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> <svg class="inline-block h-[1.25em] w-[1.25em] shrink-0 align-[-0.25em] text-accent" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+              <a href="https://digitaka.id"target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> <svg class="inline-block h-[1.25em] w-[1.25em] shrink-0 align-[-0.25em] text-accent" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
             </div>
           </article>
 
           <article class="group md:mt-24">
-            <a href="#" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
+            <div class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
               <img src="assets/proyek/riset-hilal.jpg" alt="Poster riset Magister Informatika UAD tentang optimasi Phase Stretch Transform dan Morphological Arc Filtering untuk deteksi hilal otomatis" loading="lazy" class="h-full w-full object-cover object-top transition duration-500 group-hover:scale-105" />
-            </a>
+            </div>
             <div class="mt-4 flex items-start justify-between gap-4">
               <h3 class="text-lg font-semibold transition group-hover:text-accent">Riset Deteksi Hilal</h3>
               <p class="shrink-0 text-xs text-neutral-400">Researcher</p>
             </div>
             <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p4">Riset deteksi hilal otomatis dengan Phase Stretch Transform dan Morphological Arc Filtering, dirangkum dalam poster ilmiah.</p>
-            <div class="mt-3 flex gap-4 text-sm font-medium">
-              <a href="#" target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> <svg class="inline-block h-[1.25em] w-[1.25em] shrink-0 align-[-0.25em] text-accent" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-            </div>
           </article>
 
           <article class="group">
-            <a href="#" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
+            <div class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
               <img src="assets/proyek/desain-ui-ux.webp" alt="Rancangan antarmuka UI/UX situs properti Raku.com dengan pencarian rumah dan daftar listing" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-            </a>
+            </div>
             <div class="mt-4 flex items-start justify-between gap-4">
               <h3 class="text-lg font-semibold transition group-hover:text-accent">Desain UI/UX Website Properti</h3>
               <p class="shrink-0 text-xs text-neutral-400">Design</p>
             </div>
             <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p5">Rancangan antarmuka (UI/UX) situs properti, dari beranda dan pencarian sampai daftar listing.</p>
-            <div class="mt-3 flex gap-4 text-sm font-medium">
-              <a href="#" target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> <svg class="inline-block h-[1.25em] w-[1.25em] shrink-0 align-[-0.25em] text-accent" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-            </div>
           </article>
 
           <article class="group md:mt-24">
-            <a href="#" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
+            <div class="block aspect-[4/3] overflow-hidden rounded-sm bg-neutral-100">
               <img src="assets/proyek/desain-book-abstract.jpg" alt="Desain sampul Book of Abstract Borobudur International Symposium ke-7 tahun 2025 berwarna hijau tosca" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-            </a>
+            </div>
             <div class="mt-4 flex items-start justify-between gap-4">
               <h3 class="text-lg font-semibold transition group-hover:text-accent">Desain Book of Abstract</h3>
               <p class="shrink-0 text-xs text-neutral-400">Design</p>
             </div>
             <p class="mt-1 text-sm text-neutral-500" data-i18n="projects.p6">Desain sampul Book of Abstract untuk Borobudur International Symposium ke-7 (2025).</p>
-            <div class="mt-3 flex gap-4 text-sm font-medium">
-              <a href="#" target="_blank" rel="noopener" class="underline decoration-accent underline-offset-4 hover:text-accent"><span data-i18n="projects.view">Lihat Hasil</span> <svg class="inline-block h-[1.25em] w-[1.25em] shrink-0 align-[-0.25em] text-accent" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-            </div>
           </article>
 
         </div>
