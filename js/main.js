@@ -10,8 +10,9 @@ const translations = {
     'nav.contact': 'Kontak',
     'nav.cta': 'Hubungi',
 
-    // TEBAKAN: peran & kalimat hero
-    'hero.role': 'Web Developer &amp;<br />Digital Specialist',
+    'hero.title': 'Halo, saya Ady',
+    // TEBAKAN: kalimat hero
+    'hero.role': 'Web Developer &amp;<br />UI/UX Designer',
     'hero.basedIn': 'Berbasis di',
     'hero.available': 'Tersedia',
     'hero.forProjects': 'untuk proyek baru',
@@ -25,10 +26,14 @@ const translations = {
     'hero.ctaContact': 'Hubungi Saya',
 
     'about.kicker': '[ Tentang Saya ]',
-    'about.title': 'Halo, saya Ady.',
-    // TEBAKAN: paragraf Tentang Saya (fakta dari pengguna: staf Humas & Protokoler UNIMMA, lulusan S2 Informatika UAD)
-    'about.body': 'Saya staf Humas &amp; Protokoler di UNIMMA dan lulusan S2 Informatika UAD. Sehari-hari saya terbiasa menyampaikan pesan dengan jelas kepada banyak orang, dan latar belakang informatika membuat saya bisa mewujudkannya sebagai produk digital. Perpaduan itu yang saya bawa ke setiap proyek klien.',
-    // TEBAKAN: label tiga angka (angkanya ada di index.html)
+    // TEBAKAN: judul & paragraf Tentang Saya
+    'about.title': 'Apa yang saya tawarkan.',
+    'about.body': 'Saya web developer dan desainer UI/UX yang membantu UMKM, sekolah, dan institusi tampil profesional secara online. Saya mengerjakan website dari desain hingga SEO, merancang antarmuka dan materi visual, serta mengotomasi pekerjaan berulang dengan AI.',
+    'about.skillDesign': 'Desain',
+    'about.skillAi': 'AI &amp; Riset',
+    'about.chipGraphic': 'Desain Grafis',
+    'about.chipAutomation': 'Otomasi dengan AI',
+    // Label tiga angka (angkanya ada di index.html)
     'about.stat1': 'Tahun pengalaman',
     'about.stat2': 'Proyek selesai',
     'about.stat3': 'Klien terbantu',
@@ -38,8 +43,8 @@ const translations = {
     'projects.subtitle': 'Beberapa pekerjaan yang pernah saya tangani, masing-masing dengan tantangan dan solusinya sendiri.',
     'projects.view': 'Lihat Hasil',
     // TEBAKAN: deskripsi enam proyek (belum dikonfirmasi pengguna)
-    'projects.p1': 'Situs resmi Fakultas Agama Islam UNIMMA untuk menyampaikan informasi program studi, berita, dan pendaftaran mahasiswa baru.',
-    'projects.p2': 'Sistem e-tiket untuk Jalan Sehat Milad 62 UNIMMA, lengkap dengan kode QR untuk penukaran kaos dan kupon.',
+    'projects.p1': 'Situs resmi sebuah fakultas untuk menyampaikan informasi program studi, berita, dan pendaftaran mahasiswa baru.',
+    'projects.p2': 'Rancangan antarmuka aplikasi perbankan di ponsel, dari beranda dan pindai QR sampai halaman pembayaran.',
     'projects.p3': 'Website untuk Digitaka yang menampilkan profil dan layanannya dengan tampilan rapi dan responsif.',
     'projects.p4': 'Riset deteksi hilal otomatis dengan Phase Stretch Transform dan Morphological Arc Filtering, dirangkum dalam poster ilmiah.',
     'projects.p5': 'Rancangan antarmuka (UI/UX) situs properti, dari beranda dan pencarian sampai daftar listing.',
@@ -49,15 +54,15 @@ const translations = {
     'services.subtitle': 'Apa yang bisa saya bantu untuk bisnis Anda.',
     // TEBAKAN: semua deskripsi layanan
     'services.s1.title': 'Web Dev',
-    'services.s1.body': 'Landing page, company profile, dan toko online yang cepat dan responsif.',
+    'services.s1.body': 'Company profile, landing page, toko online, dan sistem web, dari desain hingga SEO.',
     'services.s2.title': 'Design',
-    'services.s2.body': 'Desain UI, materi visual, dan identitas brand yang rapi dan konsisten.',
+    'services.s2.body': 'UI/UX web dan aplikasi, branding, serta desain grafis untuk publikasi.',
     'services.s3.title': 'Ads',
     'services.s3.body': 'Iklan Meta/Google yang tertarget untuk mendatangkan calon pelanggan.',
     'services.s4.title': 'AI Automation',
     'services.s4.body': 'Otomatisasi pekerjaan berulang (chatbot, alur kerja, laporan) dengan AI.',
     'services.s5.title': 'Researcher',
-    'services.s5.body': 'Riset pasar, kompetitor, dan pengguna sebagai dasar keputusan bisnis.',
+    'services.s5.body': 'Riset pengolahan citra digital dan computer vision.',
 
     'contact.title1': 'Punya proyek?',
     'contact.title2': 'Mari bicara.',
@@ -68,9 +73,7 @@ const translations = {
     // TEBAKAN: pesan WA otomatis
     'contact.waMessage': 'Halo Ady, saya tertarik bekerja sama untuk sebuah proyek. Boleh diskusi?',
 
-    'footer.rights': 'Hak cipta dilindungi.',
-    'footer.built': 'Dibuat dengan HTML &amp; Tailwind CSS.',
-  },
+    'footer.rights': 'Hak cipta dilindungi.',  },
 
   en: {
     'nav.about': 'About',
@@ -79,7 +82,8 @@ const translations = {
     'nav.contact': 'Contact',
     'nav.cta': 'Contact',
 
-    'hero.role': 'Web Developer &amp;<br />Digital Specialist',
+    'hero.role': 'Web Developer &amp;<br />UI/UX Designer',
+    'hero.title': "Hi, I'm Ady",
     'hero.basedIn': 'Based in',
     'hero.available': 'Available',
     'hero.forProjects': 'for new projects',
@@ -92,8 +96,12 @@ const translations = {
     'hero.ctaContact': 'Contact Me',
 
     'about.kicker': '[ About Me ]',
-    'about.title': "Hi, I'm Ady.",
-    'about.body': 'I work as a Public Relations &amp; Protocol staff member at UNIMMA and hold a Master’s degree in Informatics from UAD. Day to day I communicate clearly with many people, and my informatics background lets me turn that into digital products. That combination is what I bring to every client project.',
+    'about.title': 'What I offer.',
+    'about.body': 'I am a web developer and UI/UX designer who helps small businesses, schools, and institutions look professional online. I build websites from design through SEO, create interfaces and visual materials, and automate repetitive work with AI.',
+    'about.skillDesign': 'Design',
+    'about.skillAi': 'AI &amp; Research',
+    'about.chipGraphic': 'Graphic Design',
+    'about.chipAutomation': 'AI Automation',
     'about.stat1': 'Years of experience',
     'about.stat2': 'Projects completed',
     'about.stat3': 'Clients helped',
@@ -102,8 +110,8 @@ const translations = {
     'projects.title': 'Selected Works',
     'projects.subtitle': 'A few pieces of work I have handled, each with its own challenge and solution.',
     'projects.view': 'View Result',
-    'projects.p1': 'The official website of UNIMMA’s Faculty of Islamic Studies, presenting study programs, news, and new student registration.',
-    'projects.p2': 'An e-ticket system for the UNIMMA 62nd Anniversary Fun Walk, with a QR code for redeeming shirts and coupons.',
+    'projects.p1': 'The official website of a university faculty, presenting study programs, news, and new student registration.',
+    'projects.p2': 'A mobile banking app interface design, from the home screen and QR scan to the payment page.',
     'projects.p3': 'A website for Digitaka presenting its profile and services in a clean, responsive layout.',
     'projects.p4': 'Research on automatic crescent moon (hilal) detection using Phase Stretch Transform and Morphological Arc Filtering, summarized in a scientific poster.',
     'projects.p5': 'A UI/UX design for a property website, from the homepage and search to the listing cards.',
@@ -112,15 +120,15 @@ const translations = {
     'services.title': 'Services',
     'services.subtitle': 'How I can help your business.',
     'services.s1.title': 'Web Dev',
-    'services.s1.body': 'Landing pages, company profiles, and online stores that are fast and responsive.',
+    'services.s1.body': 'Company profiles, landing pages, online stores, and web systems, from design through SEO.',
     'services.s2.title': 'Design',
-    'services.s2.body': 'UI design, visual materials, and brand identity that feel clean and consistent.',
+    'services.s2.body': 'Web and app UI/UX, branding, and graphic design for publications.',
     'services.s3.title': 'Ads',
     'services.s3.body': 'Targeted Meta/Google ads that bring in potential customers.',
     'services.s4.title': 'AI Automation',
     'services.s4.body': 'Automating repetitive work (chatbots, workflows, reports) with AI.',
     'services.s5.title': 'Researcher',
-    'services.s5.body': 'Market, competitor, and user research as a basis for business decisions.',
+    'services.s5.body': 'Research in digital image processing and computer vision.',
 
     'contact.title1': 'Have a project?',
     'contact.title2': "Let's talk.",
@@ -129,9 +137,7 @@ const translations = {
     'contact.email': 'Send Email',
     'contact.waMessage': "Hi Ady, I'm interested in working together on a project. Can we talk?",
 
-    'footer.rights': 'All rights reserved.',
-    'footer.built': 'Built with HTML &amp; Tailwind CSS.',
-  },
+    'footer.rights': 'All rights reserved.',  },
 };
 
 const STORAGE_KEY = 'lang';

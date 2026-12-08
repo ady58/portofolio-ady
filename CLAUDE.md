@@ -18,9 +18,9 @@ Website portofolio satu halaman milik **Ady** (nama tampil **adymndz**) untuk me
 
 ## Arsitektur
 
-- `index.html`: seluruh markup dan konfigurasi Tailwind (`tailwind.config` di `<script>` dalam `<head>`), ditambah sedikit CSS kustom di `<style>` (`.giant`, `.ph`).
+- `index.html`: seluruh markup dan konfigurasi Tailwind (`tailwind.config` di `<script>` dalam `<head>`), ditambah sedikit CSS kustom di `<style>` (`.hero-title`, `.giant`).
 - `js/main.js`: toggle bahasa, menu mobile, tahun footer.
-- `assets/`: `foto.jpg`, `cv.pdf`, `proyek/proyek-N.jpg`. File ini belum ada; selama kosong, halaman menampilkan placeholder.
+- `assets/`: `foto.jpg` (foto profil), `cv.pdf`, dan gambar proyek di `proyek/`.
 
 ### Dua bahasa (i18n)
 
@@ -31,25 +31,22 @@ Website portofolio satu halaman milik **Ady** (nama tampil **adymndz**) untuk me
 - Nama, kota, tag proyek, URL, dan nama keahlian ditulis langsung di HTML (tidak diterjemahkan).
 - Cek cepat kunci yang hilang: bandingkan semua `data-i18n` di `index.html` dengan kunci di kedua kamus.
 
-### Placeholder gambar
-
-Gambar dibungkus `<div|a class="ph" data-label="path">` dan `<img ... onerror="this.remove()">`. Kalau file tidak ada, `<img>` dihapus dan label dari `::before` terlihat di atas latar `#f0f0f0`.
-
 ## Aturan desain
 
 **Warna**
 - Latar `white`; teks utama `neutral-900`; teks sekunder `neutral-500` / `neutral-600`; label redup `neutral-400`; garis `neutral-100` (pemisah section) / `neutral-200` (chip, daftar layanan).
 - Aksen `accent` `#F97316`, hover `accent-dark` `#EA580C`, `accent-soft` `#FFF1E6`. Semuanya didefinisikan di `tailwind.config`.
-- Oranye **hanya untuk aksen**: tombol CTA, kata kunci di kalimat hero, hover judul/link, titik status, panah `↗`, titik setelah nama. Jangan dipakai untuk blok/latar besar.
+- Oranye **hanya untuk aksen**: tombol CTA, kata kunci di kalimat hero, hover judul/link, titik status, panah serong (SVG seukuran teks, bukan karakter `↗`), titik setelah nama. Jangan dipakai untuk blok/latar besar.
 - Tombol sekunder hitam `bg-neutral-900` → hover `neutral-700` (atau `accent` di CTA kontak).
 
 **Font**
 - Inter 400/500/600/700 dari Google Fonts (`font-sans`).
-- Judul: `font-semibold tracking-tight`. Judul section: `text-4xl md:text-6xl`. Nama raksasa (hero & footer): kelas `.giant` → `clamp(3.5rem, 15vw, 13rem)`, line-height `.85`, letter-spacing `-0.05em`.
+- Judul: `font-semibold tracking-tight`. Judul section: `text-4xl md:text-6xl`. Judul hero: `.hero-title` → `clamp(2.75rem, 11vw, 9.5rem)`. Nama raksasa di footer: `.giant` → `clamp(3.5rem, 15vw, 13rem)`, line-height `.85`, letter-spacing `-0.05em`.
 - Label kecil: `text-xs`/`text-sm`, `uppercase tracking-wider` untuk subjudul.
 
 **Spacing & layout**
 - Kontainer: `mx-auto max-w-6xl px-5`. Section: `py-24` + `border-t border-neutral-100`; anchor diberi `scroll-mt-20` karena navbar sticky.
+- Hero berlatar garis grid gaya Swiss: 4 kolom, garis tipis, `aria-hidden`, di belakang teks (`-z-10`).
 - Mobile dulu; 2 kolom di `md:`. Kartu proyek ganjil-genap berselang (`md:mt-24` di kolom kanan).
 - Tombol: `rounded-full px-6 py-3 text-sm font-semibold`. Chip: `rounded-full border border-neutral-200 px-4 py-1.5`.
 - Gambar: foto 16:9 (4:3 di HP), proyek 4:3; hover `group-hover:scale-105`.
