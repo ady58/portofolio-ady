@@ -39,6 +39,10 @@ Dokumen ini merangkum tujuan, susunan halaman, dan status setiap konten. Ini ada
 > - 🔲 Belum: `assets/og-image.jpg`, alamat domain (untuk `og:image`, `og:url`, canonical), konversi `website-digitaka.png` (780 KB) ke WebP.
 > - Saat upload, kirim hanya `index.html`, `js/`, `assets/`. Jangan sertakan `sumber-asli/` (berisi gambar asli yang belum disensor).
 
+> **Mode gelap (2026-12-11, berlaku):**
+> - Tombol bulan/matahari di navbar; tampilan awal **selalu terang**; pilihan pengunjung diingat ✅.
+> - Warna gelap (latar neutral-950, teks neutral-100, tombol hitam berbalik jadi terang, aksen oranye tetap) ⚠️ TEBAKAN.
+
 ## 1. Tujuan & audiens
 
 | Hal | Keputusan | Status |
@@ -188,7 +192,7 @@ Hasil penerapan saat itu (riwayat; bagian 4, 4b, 4c bisa sudah diganti revisi ya
 
 ## 5. Di luar cakupan (untuk saat ini)
 
-Form kontak, testimoni, FAQ, blog, mode gelap, dan build step (Tailwind CLI).
+Form kontak, testimoni, FAQ, blog, dan build step (Tailwind CLI).
 
 ## 6. Checklist sebelum online
 

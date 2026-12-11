@@ -164,7 +164,10 @@ function setLanguage(lang) {
     const active = btn.dataset.langBtn === lang;
     btn.classList.toggle('bg-neutral-900', active);
     btn.classList.toggle('text-white', active);
+    btn.classList.toggle('dark:bg-neutral-100', active);
+    btn.classList.toggle('dark:text-neutral-900', active);
     btn.classList.toggle('text-neutral-500', !active);
+    btn.classList.toggle('dark:text-neutral-400', !active);
     btn.setAttribute('aria-pressed', String(active));
   });
 
@@ -179,6 +182,22 @@ setLanguage(saved === 'en' ? 'en' : 'id');
 document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
   btn.addEventListener('click', () => setLanguage(btn.dataset.langBtn));
 });
+
+// ===== Mode gelap =====
+// Class `dark` awal sudah dipasang skrip di <head> (bawaan terang).
+const THEME_KEY = 'theme';
+const themeBtn = document.getElementById('theme-btn');
+const root = document.documentElement;
+
+function setTheme(theme) {
+  const dark = theme === 'dark';
+  root.classList.toggle('dark', dark);
+  themeBtn.setAttribute('aria-pressed', String(dark));
+  try { localStorage.setItem(THEME_KEY, dark ? 'dark' : 'light'); } catch (e) { /* mode privat: abaikan */ }
+}
+
+themeBtn.setAttribute('aria-pressed', String(root.classList.contains('dark')));
+themeBtn.addEventListener('click', () => setTheme(root.classList.contains('dark') ? 'light' : 'dark'));
 
 // Menu mobile
 const menuBtn = document.getElementById('menu-btn');

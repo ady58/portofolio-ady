@@ -39,6 +39,11 @@ Website portofolio satu halaman milik **Ady** (nama tampil **adymndz**) untuk me
 - Oranye **hanya untuk aksen**: tombol CTA, kata kunci di kalimat hero, hover judul/link, titik status, panah serong (SVG seukuran teks, bukan karakter `↗`), titik setelah nama. Jangan dipakai untuk blok/latar besar.
 - Tombol sekunder hitam `bg-neutral-900` → hover `neutral-700` (atau `accent` di CTA kontak).
 
+**Mode gelap**
+- `darkMode: 'class'`; bawaan terang. Skrip di `<head>` memasang class `dark` dari `localStorage` (kunci `theme`), tombol `#theme-btn` ditangani `setTheme()` di `js/main.js`.
+- Setiap elemen berwarna baru wajib punya varian `dark:`: latar `neutral-950`, teks `neutral-100`, sekunder `neutral-400`, redup `neutral-500`, garis `neutral-900` (section) / `neutral-800` (chip, daftar). Tombol hitam berbalik: `dark:bg-neutral-100 dark:text-neutral-900`.
+- Varian `dark:` warna menimpa `hover:` biasa, jadi sertakan juga `dark:hover:`.
+
 **Font**
 - Inter 400/500/600/700 dari Google Fonts (`font-sans`).
 - Judul: `font-semibold tracking-tight`. Judul section: `text-4xl md:text-6xl`. Judul hero: `.hero-title` → `clamp(2.75rem, 11vw, 9.5rem)`. Nama raksasa di footer: `.giant` → `clamp(3.5rem, 15vw, 13rem)`, line-height `.85`, letter-spacing `-0.05em`.
