@@ -73,7 +73,10 @@ const translations = {
     // TEBAKAN: pesan WA otomatis
     'contact.waMessage': 'Halo Ady, saya tertarik bekerja sama untuk sebuah proyek. Boleh diskusi?',
 
-    'footer.rights': 'Hak cipta dilindungi.',  },
+    'footer.rights': 'Hak cipta dilindungi.',
+    'footer.builtWith': 'Dibangun dengan',
+    // TEBAKAN: daftar teknologi belum dikonfirmasi pengguna
+    'footer.builtUsing': 'menggunakan HTML, Tailwind CSS &amp; JavaScript.',  },
 
   en: {
     'nav.about': 'About',
@@ -137,7 +140,9 @@ const translations = {
     'contact.email': 'Send Email',
     'contact.waMessage': "Hi Ady, I'm interested in working together on a project. Can we talk?",
 
-    'footer.rights': 'All rights reserved.',  },
+    'footer.rights': 'All rights reserved.',
+    'footer.builtWith': 'Built with',
+    'footer.builtUsing': 'using HTML, Tailwind CSS &amp; JavaScript.',  },
 };
 
 const STORAGE_KEY = 'lang';

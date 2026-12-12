@@ -29,7 +29,7 @@ Dokumen ini merangkum tujuan, susunan halaman, dan status setiap konten. Ini ada
 > - Kartu 1 jadi **"Website Fakultas Kampus"** tanpa nama kampus di teks ✅; gambarnya tetap (logo kampus masih terlihat, disetujui).
 > - Kartu 2 (tiket jalan sehat) **sudah diganti** dengan desain UI/UX aplikasi Alif Bank ✅. Gambar tiket dihapus dari `assets/proyek/`.
 > - Kontak: ditambah Dribbble dan Pinterest ✅.
-> - Footer: kalimat "Dibuat dengan HTML & Tailwind CSS" dihapus ✅.
+> - Footer: kalimat "Dibuat dengan HTML & Tailwind CSS" dihapus ✅, lalu **dikembalikan atas revisi pengguna** (2026-12-12) dengan format "Dibangun dengan ♥ menggunakan HTML, Tailwind CSS & JavaScript." sejajar dengan copyright (`footer.builtWith`, `footer.builtUsing`). Daftar teknologinya ⚠️ TEBAKAN.
 
 > **Audit pra-rilis (2026-12-08, berlaku):**
 > - `<title>` dan `og:title`: "adymndz — Web Developer & UI/UX Designer" ✅.
