@@ -34,7 +34,7 @@ Dokumen ini merangkum tujuan, susunan halaman, dan status setiap konten. Ini ada
 > **Audit pra-rilis (2026-12-08, berlaku):**
 > - `<title>` dan `og:title`: "adymndz — Web Developer & UI/UX Designer" ✅.
 > - Link "Lihat Hasil" hanya di kartu yang punya URL: Digitaka → `https://digitaka.id` ✅. Kartu lain tanpa link.
-> - Favicon `assets/favicon.svg` ("a" putih berlatar hitam, titik oranye) ⚠️ TEBAKAN desain.
+> - Favicon `assets/favicon-32.png` (+ `apple-touch-icon.png`, `favicon-512.png`): crop wajah dari `foto.jpg` (3D cartoon) ✅ FINAL.
 > - Gambar Digitaka dipotong dari sisi kanan (`object-left`) agar judulnya terbaca.
 > - 🔲 Belum: `assets/og-image.jpg`, alamat domain (untuk `og:image`, `og:url`, canonical), konversi `website-digitaka.png` (780 KB) ke WebP.
 > - Saat upload, kirim hanya `index.html`, `js/`, `assets/`. Jangan sertakan `sumber-asli/` (berisi gambar asli yang belum disensor).
